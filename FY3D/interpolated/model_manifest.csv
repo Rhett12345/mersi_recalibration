@@ -1,8 +1,8 @@
-sensor,channel,segment,method,first_observed,last_observed,n_observed,outer_validation_dates,model_description
-FY3D,1,all,linear,20180103,20250115,180,18,linear
-FY3D,2,all,linear,20180103,20250115,180,18,linear
-FY3D,3,all,linear,20180103,20250115,180,18,linear
-FY3D,4,all,linear,20180103,20250115,180,18,linear
-FY3D,5,all,linear,20180103,20250115,177,18,linear
-FY3D,6,all,linear,20180103,20250115,177,18,linear
-FY3D,7,all,spline_10,20180103,20250115,180,18,spline_10
+sensor,channel,segment,method,first_observed,last_observed,candidate_strict_dates,n_qc_passed,n_qc_rejected,n_mad_rejected,n_observed,cv_30d_folds,cv_30d_toa_rmse_pp,cv_30d_refstar_rmse_pp,min_gp_length_scale_days,gp_length_scales,selection_rule,model_description,rej_insufficient_n,rej_low_dr,rej_low_r2,extrapolated_days
+FY3D,1,all,detrended_spline,20180108,20241216,186,142,44,14,128,61,1.1165106062214274,0.6048046427141489,,,min_30d_blocked_toa_rmse,detrended_spline,25,18,1,81
+FY3D,2,all,detrended_exp_gp_matern,20180108,20250115,186,145,41,16,129,64,1.0603537110674282,0.5372926418580755,45.68613815283462,"45.69,618.61",min_30d_blocked_toa_rmse,"detrended_exp_gp_matern(ls=45.7d,618.6d)",25,15,1,51
+FY3D,3,all,detrended_spline,20180108,20250115,186,145,41,14,131,62,1.1259041037669941,0.5867932708157855,,,min_30d_blocked_toa_rmse,detrended_spline,25,15,1,51
+FY3D,4,all,detrended_exp_gp_matern,20180108,20250115,186,146,40,15,131,64,1.282219823390286,0.6495794311027758,30.000000000000004,"32.35,30.00",min_30d_blocked_toa_rmse,"detrended_exp_gp_matern(ls=32.3d,30.0d)",25,12,3,51
+FY3D,5,all,detrended_exp_gp_matern,20180207,20241202,186,120,66,11,109,54,0.7582984561419349,0.444302452890516,401.2892840973195,"404.94,401.29",min_30d_blocked_toa_rmse,"detrended_exp_gp_matern(ls=404.9d,401.3d)",35,23,8,125
+FY3D,6,all,detrended_exp_gp_matern,20180108,20250103,186,134,52,11,123,60,1.261302880885196,0.6799178772101359,33.41627229337583,"33.42,54.42",min_30d_blocked_toa_rmse,"detrended_exp_gp_matern(ls=33.4d,54.4d)",35,13,4,63
+FY3D,7,all,spline_10,20180108,20241202,186,143,43,14,129,62,0.9572915199795268,0.5389087774067424,,,min_30d_blocked_toa_rmse,spline_10,25,13,5,95
