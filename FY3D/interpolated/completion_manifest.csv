@@ -1,8 +1,8 @@
 sensor,channel,segment,method,first_observed,last_observed,n_observed,strict_anchors,relaxed_anchors,fallback_days,extrapolated_days,selection_scope
-FY3D,1,all,detrended_spline,20180108,20241216,128,128,0,0,81,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,2,all,detrended_exp_gp_matern,20180108,20250115,129,129,0,0,51,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,3,all,detrended_spline,20180108,20250115,131,131,0,0,51,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,4,all,detrended_exp_gp_matern,20180108,20250115,131,131,0,0,51,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,5,all,detrended_exp_gp_matern,20180207,20241202,109,109,0,0,125,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,6,all,detrended_exp_gp_matern,20180108,20250103,123,123,0,0,63,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
-FY3D,7,all,spline_10,20180108,20241202,129,129,0,0,95,30d_blocked_cv_paired_1se_no_linear_smooth_boundary
+FY3D,1,all,detrended_spline,20180108,20241216,128,128,0,0,81,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,2,all,detrended_spline,20180108,20250115,129,129,0,0,51,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,3,all,detrended_gp_matern,20180108,20250115,131,131,0,0,51,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,4,all,spline_10,20180108,20250115,131,131,0,0,51,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,5,all,detrended_exp_gp_matern,20180207,20241202,109,109,0,0,125,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,6,all,detrended_exp_gp_matern,20180108,20250103,123,123,0,0,63,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
+FY3D,7,all,spline_10,20180108,20241202,129,129,0,0,95,global_30d_blocked_cv_composite_uncertainty_irls_huber_no_linear_smooth_boundary
